@@ -58,3 +58,9 @@ sudo dnf distro-sync ibus-mozc --refresh
 ```
 2055492159 569864517 759844606 1610304449 876946123 1771074083 1046608507 1045800357
 ```
+
+- Save extension settings
+
+```bash
+dconf dump /org/gnome/shell/extensions/
+```

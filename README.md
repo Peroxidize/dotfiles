@@ -62,5 +62,5 @@ sudo dnf distro-sync ibus-mozc --refresh
 - Save extension settings
 
 ```bash
-dconf dump /org/gnome/shell/extensions/
+dconf dump /org/gnome/shell/extensions/ > dconf-settings.ini
 ```
